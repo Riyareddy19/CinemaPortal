@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Movies | Cinema Portal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+<div class="container">
+<a class="navbar-brand" href="index.html">CinemaPortal</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link active" href="movies.html">Movies</a></li>
+<li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+<a class="nav-link text-danger" href="#" onclick="logout()">Logout</a>
+
+
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- Page Heading -->
+<section class="movies-section py-5">
+  <div class="container">
+
+    <!-- Hero Title -->
+    <div class="text-center mb-4">
+      <h1 class="hero-title">Movie Listings</h1>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="row mb-5 justify-content-center">
+      <div class="col-md-6">
+        <div class="search-wrapper">
+          <input 
+            type="text" 
+            id="searchInput" 
+            class="form-control search-box" 
+            placeholder="Search movies..."
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Movies Grid -->
+    <div class="row g-4" id="movie-container"></div>
+
+</section>
+</div>
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/movies.js"></script>
+  
+</body>
+</html>

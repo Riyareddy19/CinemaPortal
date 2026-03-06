@@ -1,0 +1,493 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0a192f, #112240, #1c2e4a);
+  color: #ffffff;
+}
+
+
+/* Navbar */
+.navbar {
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(10px);
+    position: relative;
+    z-index: 1000;
+
+
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  color: white !important;
+  margin-left: 20px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #ffcc00 !important;
+}
+
+/* Hero Section */
+.hero {
+  background:
+      linear-gradient(
+          135deg,
+          rgba(0,0,0,0.85),
+          rgba(20,20,20,0.7)
+      ),
+      url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba')
+      center/cover no-repeat;
+
+  padding: 140px 0;
+  text-align: center;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, 
+      rgba(255,215,0,0.35), 
+      transparent 60%);
+  z-index: 1;
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+
+.hero h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+    background: linear-gradient(90deg, #ffffff, #eded59, #ffae00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 25px rgba(255, 215, 0, 0.28)
+    ;
+}
+
+
+.hero p {
+  font-size: 1.2rem;
+  margin-top: 20px;
+  opacity: 0.9;
+}
+
+/* Glowing Button */
+.btn-custom {
+  background: linear-gradient(45deg, #ca2424, #ff8c00);
+  border: none;
+  padding: 14px 38px;
+  font-weight: 600;
+  border-radius: 50px;
+  color: black;
+  transition: 0.4s;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
+}
+
+.btn-custom:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 35px rgba(255, 215, 0, 0.9);
+}
+
+/* Features Section */
+.features {
+  padding: 120px 0;
+  margin-top: -40px;
+}
+.features-section {
+  background: linear-gradient(135deg, #0f1e35, #1a2f4d);
+  padding: 80px 0;
+}
+
+
+
+
+/* Glass Cards */
+.card {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  padding: 40px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.badge {
+    font-size: 0.8rem;
+    padding: 6px 10px;
+}
+/* Background */
+.movies-section {
+  background: 
+      radial-gradient(circle at 20% 20%, rgba(255,215,0,0.08), transparent 40%),
+      radial-gradient(circle at 80% 30%, rgba(0,123,255,0.08), transparent 40%),
+      linear-gradient(to bottom, #0b1c2d, #081522);
+  min-height: 100vh;
+  padding-top: 90px;
+  padding-bottom: 60px;
+}
+
+
+/* Section Title */
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #f2d47b;
+  position: relative;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+/* Card */
+.movie-card {
+  background: rgba(20, 40, 65, 0.9);
+  border-radius: 18px;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  border: 1px solid rgba(255,255,255,0.05);
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 0.8s ease forwards;
+}
+@keyframes fadeUp {
+  to {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+.movie-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+}
+
+
+/* Poster Wrapper */
+.poster-wrapper {
+    position: relative;
+    border-radius: 18px;
+}
+
+.movie-img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+.movie-card:hover .movie-img {
+    transform: scale(1.05);
+}
+
+/* Dark overlay for premium feel */
+.poster-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40%;
+    background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+}
+
+/* Content */
+.movie-content {
+  padding: 20px 15px 25px 15px;
+}
+
+
+.movie-title {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+
+.release-date {
+    color: #aaaaaa;
+    font-size: 0.85rem;
+    margin-bottom: 18px;
+}
+
+/* Buttons */
+.movie-card .btn-danger {
+    background: linear-gradient(45deg, #ff7d63, #ebde54);
+    border: none;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+.movie-card .btn-success {
+  background: linear-gradient(45deg, #ff7d63, #ebde54);
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+/* Badges */
+.badge {
+    border-radius: 20px;
+    padding: 6px 12px;
+}
+
+
+
+.card-title {
+  color: #ffd700;
+  font-weight: 600;
+}
+.card h3 {
+  color: #ffd700; /* gold accent */
+}
+
+.card p {
+  color: #e6f1ff;
+  opacity: 0.85;
+}
+
+
+
+/* Footer */
+footer {
+  background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+  padding: 20px 0;
+}
+
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #ffffff, #debf0e, #a9760a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 25px rgba(255, 215, 0, 0.25);
+}
+.theatre-action {
+  margin-top: 15px;
+}
+
+/* Status Badge Base */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  background: rgba(0, 255, 120, 0.1);
+    color: #00973f;
+}
+
+
+
+/* Status Dot */
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #09a54a;
+}
+.book-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 1rem;
+  color: white;
+  background: linear-gradient(45deg, #ff416c, #f86b0d);
+  transition: all 0.3s ease;
+}
+
+.book-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(255,75,43,0.4);
+}
+/* Theatre Style */
+.status-badge.theatre {
+  background: rgba(40, 167, 69, 0.15);
+  color: #28a745;
+}
+
+.status-badge.theatre .status-dot {
+  background: #28a745;
+  box-shadow: 0 0 8px #28a745;
+}
+
+/* Streaming Style */
+.status-badge.streaming {
+  background: rgba(255, 193, 7, 0.15);
+  color: #ffc107;
+}
+
+.status-badge.streaming .status-dot {
+  background: #ffc107;
+  box-shadow: 0 0 8px #ffc107;
+}
+
+
+.search-box {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  color: white;
+  padding: 14px 22px;
+  border-radius: 50px;
+  backdrop-filter: blur(12px);
+  transition: 0.3s ease;
+}
+
+.search-box::placeholder {
+  color: rgba(255,255,255,0.6);
+}
+
+.search-box:focus {
+  background: rgba(255,255,255,0.12);
+  border-color: #ffd700;
+  box-shadow: 0 0 20px rgba(255,215,0,0.35);
+  color: white;
+}
+
+
+.search-box::placeholder {
+  color: #aaa;
+}
+
+.search-box:focus {
+  background: rgba(255,255,255,0.08);
+  border-color: #ffd700;
+  box-shadow: 0 0 10px rgba(255,215,0,0.4);
+  color: white;
+}
+
+
+/* Background Section */
+.register-section {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a192f, #112240, #1c2e4a);
+  padding: 100px 0;
+}
+
+/* Glass Card */
+.register-card {
+  max-width: 600px;
+  padding: 50px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+  color: white;
+}
+
+/* Title */
+.register-card h2 {
+  font-weight: 600;
+  color: #ffd700;
+}
+
+/* Custom Inputs */
+.custom-input {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.custom-input:focus {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #ff8c00;
+  box-shadow: 0 0 10px rgba(255, 140, 0, 0.4);
+  color: white;
+}
+
+/* Placeholder Color */
+.custom-input::placeholder {
+  color: #cbd5e1;
+}
+
+/* Register Button */
+.register-btn {
+  background: linear-gradient(45deg, #ff8c00, #ff512f);
+  border: none;
+  padding: 12px;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.register-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(255, 140, 0, 0.5);
+}
+
+/* Login Section Background */
+.login-section {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a192f, #112240, #1c2e4a);
+  padding: 100px 0;
+}
+
+/* Login Card */
+.login-card {
+  max-width: 500px;
+  padding: 50px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+  color: white;
+}
+
+/* Title */
+.login-card h2 {
+  color: #ffd700;
+  font-weight: 600;
+}
+
+/* Custom Inputs */
+.custom-input {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.custom-input:focus {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #ff8c00;
+  box-shadow: 0 0 10px rgba(255, 140, 0, 0.4);
+  color: white;
+}
+
+.custom-input::placeholder {
+  color: #cbd5e1;
+}
+
+/* Login Button */
+.login-btn {
+  background: linear-gradient(45deg, #ff8c00, #ff512f);
+  border: none;
+  padding: 12px;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.login-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(255, 140, 0, 0.5);
+}
