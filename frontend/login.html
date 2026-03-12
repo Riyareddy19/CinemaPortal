@@ -31,7 +31,7 @@
         <div class="login-card mx-auto">
             <h2 class="text-center mb-4">Welcome Back</h2>
 
-            <form onsubmit="handleLogin(event)">
+            <form onsubmit="loginUser(event)">
 
                 <div class="mb-3">
                     <label class="form-label">Email Address</label>
@@ -43,7 +43,7 @@
                     <input type="password" id="password" class="form-control custom-input" placeholder="Enter your password">
                 </div>
 
-                <button type="submit" class="btn login-btn w-100">
+                <button  type= "submit" class= "btn login-btn w-100">
                     Login
                 </button>
 
@@ -57,28 +57,7 @@
         </div>
     </div>
 </section>
-<script>
-    function handleLogin(event) {
-        event.preventDefault(); // prevent page refresh
-    
-        const email = document.getElementById("email").value;
-        const password = document.getElementById("password").value;
-    
-        // Simple demo validation
-        if (email && password) {
-    
-            // Save login state
-            localStorage.setItem("isLoggedIn", "true");
-            localStorage.setItem("userEmail", email);
-    
-            // Redirect to movies page
-            window.location.href = "movies.html";
-    
-        } else {
-            alert("Please enter valid credentials.");
-        }
-    }
-    </script>
+<script src="js/login.js"></script>
     
 </body>
 </html>

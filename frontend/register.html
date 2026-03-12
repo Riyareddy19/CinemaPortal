@@ -23,29 +23,29 @@
       <div class="register-card mx-auto">
           <h2 class="text-center mb-4">Create Account</h2>
 
-          <form>
+          <form onsubmit="registerUser(event)">
               <div class="mb-3">
                   <label class="form-label">Full Name</label>
-                  <input type="text" class="form-control custom-input" placeholder="Enter your name">
+                  <input type="text"  id="name" class="form-control custom-input" placeholder="Enter your name">
               </div>
 
               <div class="mb-3">
                   <label class="form-label">Email Address</label>
-                  <input type="email" class="form-control custom-input" placeholder="Enter your email">
+                  <input type="email" id="email" class="form-control custom-input" placeholder="Enter your email">
               </div>
 
               <div class="mb-4">
                   <label class="form-label">Password</label>
-                  <input type="password" class="form-control custom-input" placeholder="Enter password">
+                  <input type="password" id="password" class="form-control custom-input" placeholder="Enter password">
               </div>
 
               <button type="submit" class="btn register-btn w-100">
-                  Register
+                Register
               </button>
           </form>
       </div>
   </div>
 </section>
-
+<script src="js/register.js"></script>
 </body>
 </html>
